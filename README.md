@@ -7,6 +7,8 @@ When you test a circuit board you hold a probe in each hand, so someone else wri
 
 It fills in the test sheet, checks the limits, and tells you which pad comes next. Anyone with the link sees the sheet fill in live.
 
+**Live: https://fantastic-firefly-842.convex.site**
+
 Made for [Build Break](https://buildbreak.sh) with Convex, AssemblyAI and Sentry.
 
 ## Try it

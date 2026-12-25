@@ -3,17 +3,17 @@
 - **Project:** Bench Callout
 - **Event:** Build Break
 - **What it does:** Logs circuit board test readings by voice, checks them against limits and calls out the next test point.
-- **Live app:** not deployed
+- **Live app:** https://fantastic-firefly-842.convex.site
 - **Repo:** https://github.com/nguyenhuuthang1206-byte/bench-callout
 - **Frontend:** Convex static hosting
-- **Convex deployment:** not deployed
+- **Convex deployment:** https://fantastic-firefly-842.convex.cloud
 - **Components:** @convex-dev/static-hosting, @convex-dev/rate-limiter
 - **Partner stack:** convex, assemblyai, sentry
 - **Convex features:** schema, indexes, queries, mutations, actions, internal mutations, crons, scheduled functions, realtime queries
 - **Auth:** none
 - **AI models:** assemblyai-stt-3-7-realtime-agent
 - **Started:** 2026-12-24T01:35:46Z
-- **Last updated:** 2026-12-24T01:35:46Z
+- **Last updated:** 2026-12-25T16:05:42Z
 
 ## Partner evidence
 
@@ -29,3 +29,8 @@ the next pad. Unlikely values are held until confirmed, and mixed units or two
 numbers in one line are refused (`shared/callout.ts`, `convex/sheets.ts`).
 Added the fault hint, custom test points, CSV download, a synthetic sample run
 and 64 tests (`shared/sheet.ts`, `shared/plans.ts`, `tests/`).
+
+### 2026-12-25 - first deployment
+Put the app on Convex static hosting with a production deployment, and turned on
+Sentry for the public build. Checked a typed reading on the live site: TP1 5.02 V,
+pass, next TP2. Voice is waiting for its key on the server.
