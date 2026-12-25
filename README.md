@@ -9,6 +9,8 @@ It fills in the test sheet, checks the limits, and tells you which pad comes nex
 
 **Live: https://fantastic-firefly-842.convex.site**
 
+![The test sheet after the recorded run, with a bad 3.3 V rail](docs/sheet.png)
+
 Made for [Build Break](https://buildbreak.sh) with Convex, AssemblyAI and Sentry.
 
 ## Try it

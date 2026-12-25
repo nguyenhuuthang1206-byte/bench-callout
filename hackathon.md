@@ -33,4 +33,6 @@ and 64 tests (`shared/sheet.ts`, `shared/plans.ts`, `tests/`).
 ### 2026-12-25 - first deployment
 Put the app on Convex static hosting with a production deployment, and turned on
 Sentry for the public build. Checked a typed reading on the live site: TP1 5.02 V,
-pass, next TP2. Voice is waiting for its key on the server.
+pass, next TP2. Then played the recorded run
+through AssemblyAI on the live site: all six readings landed on the right points and
+the sheet pointed at the 3.3 V regulator. A test error reached Sentry.
